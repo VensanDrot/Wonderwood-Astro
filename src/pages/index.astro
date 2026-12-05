@@ -32,13 +32,13 @@ const R='https://pub-8a611935d9fb484d99efd9d57c7c4f66.r2.dev';
   </div>
   <div class="viz-mobile mt-8">
     <figure class="overflow-hidden"><img src={R+'/visualize/original-room.png'} class="w-full" alt="Bedroom during renovation before the door is installed"/></figure>
+    <div class="viz-mobile-operator" aria-hidden="true">+</div>
     <div class="viz-mobile-formula">
-      <span class="font-serif text-3xl">+</span>
       <button class="viz-mobile-door active" data-viz="walnut" aria-label="Walnut door"><img src={R+'/visualize/walnut-door.jpg'} alt="Walnut door"/></button>
       <button class="viz-mobile-door" data-viz="white" aria-label="White door"><img src={R+'/doors/white-classic-panel.png'} alt="White door"/></button>
       <button class="viz-mobile-door" data-viz="mint" aria-label="Mint and gold door"><img src={R+'/doors/mint-door.jpg'} alt="Mint and gold door"/></button>
-      <span class="font-serif text-3xl">=</span>
     </div>
+    <div class="viz-mobile-operator" aria-hidden="true">=</div>
     <div class="viz-mobile-result">
       <img data-result="walnut" src={R+'/visualize/walnut-door-visual.png'} alt="Bedroom with walnut door"/>
       <img data-result="white" src={R+'/visualize/white-door-visual.png'} alt="Bedroom with white door" hidden/>
@@ -111,10 +111,10 @@ const R='https://pub-8a611935d9fb484d99efd9d57c7c4f66.r2.dev';
 .viz-desktop{display:none}
 .viz-desktop-copy,.viz-desktop-subcopy{display:none}.viz-mobile-door,.viz-door{background:transparent;border:1px solid rgba(25,29,31,.14);transition:.25s ease}
 .viz-mobile-door.active,.viz-door.active{border-color:#b8843f}
-.viz-mobile-door{width:100%;height:auto;aspect-ratio:3/5;padding:0;min-width:0;display:flex;align-items:center;justify-content:center}
-.viz-mobile-formula{display:grid;grid-template-columns:12px repeat(3,minmax(0,1fr)) 12px;align-items:center;gap:3px;margin:24px 0}
-.viz-mobile-formula>span{font-size:24px;text-align:center}
-@media(max-width:599px){#space{padding-left:8px;padding-right:8px}.viz-mobile-formula{margin:28px 0;padding:10px 0}.viz-mobile-formula>span{font-size:20px}}
+.viz-mobile-door{width:100%;height:auto;aspect-ratio:1/2;padding:0;min-width:0;display:flex;align-items:center;justify-content:center}
+.viz-mobile-formula{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:6px;margin:0}
+.viz-mobile-operator{font:32px/1 Georgia,serif;text-align:center;margin:14px 0;color:#191d1f}
+@media(max-width:599px){#space{padding-left:8px;padding-right:8px}.viz-mobile-formula{margin:0;padding:0}}
 .viz-mobile-door img,.viz-door img{width:100%;height:100%;object-fit:contain}
 .viz-mobile-result{overflow:hidden}
 .viz-mobile-result img{width:100%;height:auto;display:block}
